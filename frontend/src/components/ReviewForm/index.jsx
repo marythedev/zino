@@ -56,9 +56,9 @@ const ReviewForm = ({ addReview }) => {
                         onChange={(e) => setReview(e.target.value)}
                     />
                     <ImageUploader
-                        cdnDomain={process.env.REACT_APP_CDN_DOMAIN}
-                        publicKey={process.env.REACT_APP_UPLOADCARE_PUBLIC_KEY}
-                        secretKey={process.env.REACT_APP_UPLOADCARE_PRIVATE_KEY}
+                        cdnDomain={import.meta.env.VITE_CDN_DOMAIN}
+                        publicKey={import.meta.env.VITE_UPLOADCARE_PUBLIC_KEY}
+                        secretKey={import.meta.env.VITE_UPLOADCARE_PRIVATE_KEY}
                         multiple={true}
                         images={images}
                         onChange={setImages}

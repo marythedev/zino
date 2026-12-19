@@ -30,7 +30,7 @@ const SearchResults = () => {
         try {
             setLoaded(false);
 
-            const response = await axios.get(`${process.env.REACT_APP_BACKEND_URL}/api/products`, {
+            const response = await axios.get(`${import.meta.env.VITE_BACKEND_URL}/api/products`, {
                 params: {
                     search: query,
                     category,

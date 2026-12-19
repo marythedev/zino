@@ -10,7 +10,7 @@ const AdminPage = () => {
     const [searchTerm, setSearchTerm] = useState("");
     const [currentPage, setCurrentPage] = useState(1);
     const [usersPerPage, setUsersPerPage] = useState(20);
-    const url = process.env.REACT_APP_BACKEND_URL;
+    const url = import.meta.env.VITE_BACKEND_URL;
 
     useEffect(() => {
         const fetchUsers = async () => {

@@ -16,7 +16,7 @@ const InternalMessages = () => {
     const [replies, setReplies] = useState({});
     const [isSaved, setIsSaved] = useState(false);
     const [searchTerm, setSearchTerm] = useState('');
-    const url = process.env.REACT_APP_BACKEND_URL
+    const url = import.meta.env.VITE_BACKEND_URL
 
     const fetchMessages = useCallback(async () => {
         try {

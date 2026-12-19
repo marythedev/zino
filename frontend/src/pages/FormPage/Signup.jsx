@@ -35,7 +35,7 @@ const Signup = () => {
         }
         // Send data to the API endpoint /api/users
         fetch(
-            `${process.env.REACT_APP_BACKEND_URL}/api/users`,
+            `${import.meta.env.VITE_BACKEND_URL}/api/users`,
             {
                 method: "POST",
                 headers: {

@@ -34,7 +34,7 @@ const ProductSection = (props) => {
 
     useEffect(() => {
         if (props.name) {
-            axios.get(`${process.env.REACT_APP_BACKEND_URL}/api/products`, {
+            axios.get(`${import.meta.env.VITE_BACKEND_URL}/api/products`, {
                 params: {
                     category: props.name,
                 }

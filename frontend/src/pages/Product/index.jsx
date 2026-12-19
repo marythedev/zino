@@ -21,7 +21,7 @@ const Product = () => {
 
     useEffect(() => {
         if (id) {
-            axios.get(`${process.env.REACT_APP_BACKEND_URL}/api/products/find/${id}`)
+            axios.get(`${import.meta.env.VITE_BACKEND_URL}/api/products/find/${id}`)
                 .then((response) => {
                     setProduct(response.data);
                 }).catch((error) => {
@@ -42,7 +42,7 @@ const Product = () => {
         let newProduct = { ...product, reviews: [newReview, ...product.reviews] };
         setProduct(newProduct);
 
-        axios.put(`${process.env.REACT_APP_BACKEND_URL}/api/products/addreview/${id}`, {
+        axios.put(`${import.meta.env.VITE_BACKEND_URL}/api/products/addreview/${id}`, {
             newProduct
         }).catch((error) => {
             console.error('Error adding review:', error);

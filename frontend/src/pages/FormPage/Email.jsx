@@ -52,7 +52,7 @@ const Email = () => {
 
                 logAction(msg)
 
-                const response = await fetch(`${process.env.REACT_APP_BACKEND_URL}/api/email`, {
+                const response = await fetch(`${import.meta.env.VITE_BACKEND_URL}/api/email`, {
                     method: 'POST',
                     headers: {
                         'Content-Type': 'application/json',

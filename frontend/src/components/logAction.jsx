@@ -1,6 +1,6 @@
 export const logAction = async (message) => {
     try {
-        const response = await fetch(`${process.env.REACT_APP_BACKEND_URL}/api/log`, {
+        const response = await fetch(`${import.meta.env.VITE_BACKEND_URL}/api/log`, {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json',

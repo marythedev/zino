@@ -20,7 +20,7 @@ const Navbar = () => {
         const term = e.target.value;
         setSearchTerm(term);
         if (term) {
-            axios.get(`${process.env.REACT_APP_BACKEND_URL}/api/products?search=${term}&limit=${MAXAutocompleteSuggestions}`)
+            axios.get(`${import.meta.env.VITE_BACKEND_URL}/api/products?search=${term}&limit=${MAXAutocompleteSuggestions}`)
                 .then((response) => {
                     response.data.products = response.data.products.filter((product) =>
                         product.title.toLowerCase().startsWith(term.toLowerCase())
